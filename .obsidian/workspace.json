@@ -11,14 +11,11 @@
             "id": "777776e862305a6f",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "test canvas.canvas",
-                "viewState": {
-                  "x": -65,
-                  "y": -80,
-                  "zoom": 0
-                }
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
               }
             }
           }
@@ -88,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "test canvas.canvas",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "test canvas.canvas",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -128,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "test canvas.canvas"
+                "file": "Home.md"
               }
             }
           }
@@ -151,8 +148,8 @@
   },
   "active": "777776e862305a6f",
   "lastOpenFiles": [
-    "Home.md",
     "test canvas.canvas",
+    "Home.md",
     "Standards/IEEE 11073.md",
     "Standards/Open mHealth.md",
     "Standards",
