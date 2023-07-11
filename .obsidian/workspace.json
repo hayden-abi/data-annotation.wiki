@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "12 Labours Hayden Vault/IEEE 11073.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "12 Labours Hayden Vault/IEEE 11073.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "12 Labours Hayden Vault/IEEE 11073.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "12 Labours Hayden Vault/IEEE 11073.md"
+                "file": "Home.md"
               }
             }
           }
@@ -148,8 +148,8 @@
   },
   "active": "777776e862305a6f",
   "lastOpenFiles": [
-    "README.md",
-    "12 Labours Hayden Vault/IEEE 11073.md",
-    "Home.md"
+    "IEEE 11073.md",
+    "Home.md",
+    "README.md"
   ]
 }
