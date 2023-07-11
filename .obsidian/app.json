@@ -1,7 +1,7 @@
 {
   "showLineNumber": false,
   "readableLineLength": true,
-  "useMarkdownLinks": true,
+  "useMarkdownLinks": false,
   "newLinkFormat": "relative",
   "alwaysUpdateLinks": true
 }
