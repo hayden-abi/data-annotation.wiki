@@ -3,5 +3,8 @@
   "readableLineLength": true,
   "useMarkdownLinks": false,
   "newLinkFormat": "relative",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "spellcheckLanguages": [
+    "en-GB"
+  ]
 }
